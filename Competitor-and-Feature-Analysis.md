@@ -47,7 +47,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 1. Robust Prompt Organization (Folders, Tags & Search)
+#### 1. Robust Prompt Organization (Folders, Tags & Search)
 - **Description:**  
   Users want an easy way to organize a growing library of prompts. This includes hierarchical folders, tagging systems, and powerful search capabilities.
 - **Reddit Insights:**  
@@ -57,7 +57,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 2. Seamless Interface Integration & One-Click Insertion
+#### 2. Seamless Interface Integration & One-Click Insertion
 - **Description:**  
   Tight integration with AI chat interfaces (e.g., ChatGPT, Claude) is highly valued. Users prefer tools that allow them to insert saved prompts directly into the chat with a single click or keystroke.
 - **Reddit Insights:**  
@@ -67,7 +67,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 3. Cloud Storage & Sync Across Devices
+#### 3. Cloud Storage & Sync Across Devices
 - **Description:**  
   Cloud-based storage is favored over local storage, as it allows synchronization and backup across multiple devices.
 - **Reddit Insights:**  
@@ -77,7 +77,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 4. Sharing Capabilities & Community Libraries
+#### 4. Sharing Capabilities & Community Libraries
 - **Description:**  
   Users desire the ability to share prompts—either publicly or privately. Many wish for integrated public prompt libraries or marketplaces.
 - **Reddit Insights:**  
@@ -87,7 +87,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 5. Variable Handling & Template Prompts
+#### 5. Variable Handling & Template Prompts
 - **Description:**  
   Advanced users appreciate dynamic variables or placeholders in prompts. This allows for the creation of flexible, reusable prompt templates.
 - **Reddit Insights:**  
@@ -97,7 +97,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 6. Prompt Chaining & Automation
+#### 6. Prompt Chaining & Automation
 - **Description:**  
   The ability to chain prompts for sequential, multi-step interactions and automate workflows is a niche but growing requirement.
 - **Reddit Insights:**  
@@ -107,7 +107,7 @@ Below is a ranked list of the features most desired by users, with supporting ob
 
 ---
 
-## 7. Open-Source Transparency & Privacy
+#### 7. Open-Source Transparency & Privacy
 - **Description:**  
   Transparency through open-source development is important to many users. They want assurance that their data is secure and that there’s community-driven oversight.
 - **Reddit Insights:**  
