@@ -1,0 +1,1 @@
+https://promptmanager.github.io/extension/
