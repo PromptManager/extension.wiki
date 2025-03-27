@@ -6,7 +6,7 @@
 
 > Research performed by Perplexity, asked to find features of competitors
 
-## Competitor Features
+## Competitor Features (Based on Reddit Analysis)
 
 | **Feature/Extension**         | **PromptFolder**                                                                                                                                   | **Prompt Manager**                                                                                                                     | **AI Prompt Genius**                                                                                                                   | **ChatGPT Prompt Manager**                                                                                                    |
 |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -41,7 +41,7 @@
 
 > Research performed by Perplexity, detailed explanation of above table
 
-# Most Desired Features in Prompt Manager Extensions (Based on Reddit Analysis)
+### Detailed explanation
 
 Below is a ranked list of the features most desired by users, with supporting observations drawn from Reddit discussions across communities such as r/ChatGPT, r/PromptEngineering, r/ChatGPTPro, and r/ClaudeAI.
 
