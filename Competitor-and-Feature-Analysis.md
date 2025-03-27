@@ -1,9 +1,12 @@
+# Competitors 
 * https://chromewebstore.google.com/detail/promptfolder-chatgpt-prom/pcollgbgdjbfmjkgkooifpbakhiaedmn
 * https://chromewebstore.google.com/detail/prompt-manager/ngjapldfabekcmnkjikmpcdjlbnildom
 * https://chromewebstore.google.com/detail/ai-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo
 * https://chromewebstore.google.com/detail/chatgpt-prompt-manager/fpgdhccnlfjokogfeacdpaepkebekmih
 
 > Research performed by Perplexity, asked to find features of competitors
+
+## Competitor Features
 
 | **Feature/Extension**         | **PromptFolder**                                                                                                                                   | **Prompt Manager**                                                                                                                     | **AI Prompt Genius**                                                                                                                   | **ChatGPT Prompt Manager**                                                                                                    |
 |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
@@ -19,8 +22,9 @@
 | **Last Updated**              | September 26, 2024                                                                                                                                  | June 22, 2023                                                                                                                          | February 24, 2025                                                                                                                      | May 7, 2024                                                                                                                   |
 | **Developer**                 | PromptFolder (San Diego, CA, US)                                                                                                                    | EarlyNode GmbH (Germany)                                                                                                               | AI Prompt Genius LLC (Pocatello, ID, US)                                                                                                 | PromptXXL (Bansko, Bulgaria)                                                                                                  |
 | **Languages Supported**       | English                                                                                                                                           | English                                                                                                                                | 13 languages (including English, Deutsch, Français, etc.)                                                                              | English                                                                                                                       |
-| **Open Source**               | ❌ No                                                                                                                                              | ❌ No                                                                                                                                  | ✅ Yes (free and open source; source available on GitHub)                                                                               | ❌ No                                                                                                                         |
-
+| **Open Source**               | ❌ No                                                                                                                                              | ❌ No                                                                                                                                  | ✅ Yes (free and open source; source available on GitHub)                                                                               | ❌ No   
+                                                                                                                      |
+# Top Features
 
 > Research performed by Perplexity, asked to rank features based on how much users on reddit desire said feature
 
